@@ -5,19 +5,26 @@
   <Description>Browser MiniClient and media player for stock SageTV servers. Uses the required OpenSageTV Vibe FFmpeg Plugin for transcoding while preserving the stock Sage.jar and stock ffmpeg.</Description>
   <Author>OpenSageTV Vibe</Author>
   <CreationDate>2026.09.22</CreationDate>
-  <ModificationDate>2026.11.26</ModificationDate>
-  <Version beta="true">3.3.0</Version>
+  <ModificationDate>2026.12.09</ModificationDate>
+  <Version beta="true">3.4.0</Version>
   <OS>Windows</OS>
   <Desktop>false</Desktop>
   <ResourcePath>sagetvwebplayer</ResourcePath>
   <ReleaseNotes><![CDATA[
+3.4.0
+- Faster continuous MPEG-TS and HLS startup/seeking, buffered seeks and bounded producer read-ahead.
+- Shared optional buffer-driven bitrate adjustment, selected-audio continuity and hardware encoder controls.
+- Improved mobile/PWA navigation, live playback recovery, captions and compact ACT/AVG/PEAK diagnostics.
+- Stock SageTV remains unchanged; optional provider capabilities negotiate safe fallback.
+- Intel, NVIDIA and RX5500 results are platform-specific; experimental WSL Mesa work is not production-qualified.
+
 3.3.0
 - Compact General/Playback/Transport/Input/Diagnostics/Recovery tabs, shorter phone settings and independent graph/information controls.
 - Preserve stock SageTV with client-owned recovery, live segment handling, bounded seeking and shared optional MIM buffer-driven bitrate adjustment.
 - Add the MiniClient Home Screen PWA, safe-area/mobile layouts, Safari installation help, explicit wake lock and Media Session controls.
 - Add configurable keyboard tap/hold/repeat and one/two/three-finger, edge and corner mappings.
 - Add a 25 ms audio-offset slider, diagnostic destination/share choices and backward-compatible version2 profile backups.
-- Prefer native HLS automatically when reported, and offer explicit native/MSE transports without copying Android-only decoder settings.
+- Default new/reset Web preferences to continuous HTTP MPEG-TS; retain saved Auto/native/HLS choices, HLS adaptation and compatibility fallback.
 - Resolve English-first CEA/Teletext/DVB virtual slots and exact-local stock STV caption selection; separate broadcast/file/DVD caption epochs and clocks.
 - Bound concurrent transcoding Apply requests and reject changes belonging to a retired recording.
 
@@ -347,12 +354,12 @@
   <Dependency><JVM/><MinVersion>1.8</MinVersion></Dependency>
   <Dependency><Plugin>Jetty</Plugin><MinVersion>3.0.1</MinVersion></Dependency>
   <Dependency><Plugin>sagex-api</Plugin><MinVersion>9.1.7.0</MinVersion></Dependency>
-  <Dependency><Plugin>SageTVFFmpegPluginWinx64</Plugin><MinVersion>0.1.35</MinVersion></Dependency>
+  <Dependency><Plugin>SageTVFFmpegPluginWinx64</Plugin><MinVersion>0.1.42</MinVersion></Dependency>
   <PluginType>Standard</PluginType>
   <Package>
     <PackageType>System</PackageType>
-    <Location>https://github.com/opensagetv-vibe/opensagetv-vibe-WebClient-Plugin/releases/download/v3.3.0/sagetv-webplayer-3.3.0.zip</Location>
-    <MD5>ff3730601cc68c5265fd6d5c89a42005</MD5>
+    <Location>https://github.com/opensagetv-vibe/opensagetv-vibe-WebClient-Plugin/releases/download/v3.4.0/sagetv-webplayer-3.4.0.zip</Location>
+    <MD5>e676ba3057b68c6dfd8a77fa38f5ef6b</MD5>
     <Overwrite>true</Overwrite>
   </Package>
   <ImplementationClass></ImplementationClass>
