@@ -4,8 +4,8 @@
   <Identifier>OpenSageTVVibeClientExtensionPlugin</Identifier>
   <Author>OpenSageTV Vibe</Author>
   <CreationDate>2026.10.04</CreationDate>
-  <ModificationDate>2026.11.26</ModificationDate>
-  <Version beta="true">0.1.29</Version>
+  <ModificationDate>2026.12.09</ModificationDate>
+  <Version beta="true">0.1.31</Version>
   <OS>Linux</OS>
   <OS>Win</OS>
   <Desktop>false</Desktop>
@@ -15,8 +15,8 @@
   <ImplementationClass>org.opensagetv.vibe.clientextension.ClientExtensionPlugin</ImplementationClass>
   <Package>
     <PackageType>JAR</PackageType>
-    <Location>https://github.com/opensagetv-vibe/opensagetv-vibe-client-extension-Plugin/releases/download/v0.1.29/VibeClientExtensionPlugin-jar-0.1.29.zip</Location>
-    <MD5>a46b6a96c418ace316da2e7f85b235e0</MD5>
+    <Location>https://github.com/opensagetv-vibe/opensagetv-vibe-client-extension-Plugin/releases/download/v0.1.31/VibeClientExtensionPlugin-jar-0.1.31.zip</Location>
+    <MD5>67f06ca2980d69210d2d241a06fbc25e</MD5>
   </Package>
   <Dependency><core/><MinVersion>9.2.2</MinVersion></Dependency>
   <Webpage>https://github.com/opensagetv-vibe/opensagetv-vibe-client-extension-Plugin</Webpage>

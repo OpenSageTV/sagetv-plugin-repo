@@ -5,7 +5,7 @@
   <Author>OpenSageTV Vibe</Author>
   <CreationDate>2026.09.20</CreationDate>
   <ModificationDate>2026.10.16</ModificationDate>
-  <Version beta="true">0.1.23</Version>
+  <Version beta="true">0.1.29</Version>
   <OS>Win</OS>
   <OS>Linux</OS>
   <OS>Mac</OS>
@@ -16,8 +16,8 @@
   <ImplementationClass>org.opensagetv.vibe.coremcp.SageTVCoreMcpPlugin</ImplementationClass>
   <Package>
     <PackageType>JAR</PackageType>
-    <Location>https://github.com/opensagetv-vibe/opensagetv-vibe-core-MCP-Plugin/releases/download/v0.1.23/OpenSageTVVibeCoreMCPPlugin-jar-0.1.23.zip</Location>
-    <MD5>c2f89e0a1613459ec024c7a2e6d21a2d</MD5>
+    <Location>https://github.com/opensagetv-vibe/opensagetv-vibe-core-MCP-Plugin/releases/download/v0.1.29/OpenSageTVVibeCoreMCPPlugin-jar-0.1.29.zip</Location>
+    <MD5>1992d8b2289546e5886ca3e410cbbbd0</MD5>
   </Package>
   <Dependency><core/><MinVersion>9.2.2</MinVersion></Dependency>
   <Webpage>https://github.com/opensagetv-vibe/opensagetv-vibe-core-MCP-Plugin</Webpage>
