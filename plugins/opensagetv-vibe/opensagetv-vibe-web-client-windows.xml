@@ -5,12 +5,16 @@
   <Description>Browser MiniClient and media player for stock SageTV servers. Uses the required OpenSageTV Vibe FFmpeg Plugin for transcoding while preserving the stock Sage.jar and stock ffmpeg.</Description>
   <Author>OpenSageTV Vibe</Author>
   <CreationDate>2026.09.22</CreationDate>
-  <ModificationDate>2026.12.09</ModificationDate>
-  <Version beta="true">3.4.0</Version>
+  <ModificationDate>2026.12.14</ModificationDate>
+  <Version beta="true">3.4.1</Version>
   <OS>Windows</OS>
   <Desktop>false</Desktop>
   <ResourcePath>sagetvwebplayer</ResourcePath>
   <ReleaseNotes><![CDATA[
+3.4.1
+- Connect locally through loopback when the public SageTV API confirms a server process, avoiding Docker hostname lookup failures.
+- Preserve explicit remote server addresses and ports; report startup destination, stage and exception type on failure.
+
 3.4.0
 - Faster continuous MPEG-TS and HLS startup/seeking, buffered seeks and bounded producer read-ahead.
 - Shared optional buffer-driven bitrate adjustment, selected-audio continuity and hardware encoder controls.
@@ -358,8 +362,8 @@
   <PluginType>Standard</PluginType>
   <Package>
     <PackageType>System</PackageType>
-    <Location>https://github.com/opensagetv-vibe/opensagetv-vibe-WebClient-Plugin/releases/download/v3.4.0/sagetv-webplayer-3.4.0.zip</Location>
-    <MD5>e676ba3057b68c6dfd8a77fa38f5ef6b</MD5>
+    <Location>https://github.com/opensagetv-vibe/opensagetv-vibe-WebClient-Plugin/releases/download/v3.4.1/sagetv-webplayer-3.4.1.zip</Location>
+    <MD5>437783f464e8e4d83b9067e766fb096a</MD5>
     <Overwrite>true</Overwrite>
   </Package>
   <ImplementationClass></ImplementationClass>
