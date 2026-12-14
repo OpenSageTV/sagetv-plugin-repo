@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<PluginRepository version="2026.1214.0835">
+<PluginRepository version="2026.1214.1911">
 <SageTVPlugin>
 
   <Name>Signal Strength on OSD</Name>
@@ -3453,11 +3453,15 @@ Provides Sports Event monitoring for use by the SRE plugin
   <Author>OpenSageTV Vibe</Author>
   <CreationDate>2026.09.22</CreationDate>
   <ModificationDate>2026.12.14</ModificationDate>
-  <Version beta="true">3.4.1</Version>
+  <Version beta="true">3.4.2</Version>
   <OS>Linux</OS>
   <Desktop>false</Desktop>
   <ResourcePath>sagetvwebplayer</ResourcePath>
   <ReleaseNotes><![CDATA[
+3.4.2
+- Fix MiniClient OPENURL paths containing raw spaces, including live TV and recordings with spaced filenames.
+- Preserve encoded paths, literal plus signs, Windows separators and existing MediaFile authorization.
+
 3.4.1
 - Connect locally through loopback when the public SageTV API confirms a server process, avoiding Docker hostname lookup failures.
 - Preserve explicit remote server addresses and ports; report startup destination, stage and exception type on failure.
@@ -3809,8 +3813,8 @@ Provides Sports Event monitoring for use by the SRE plugin
   <PluginType>Standard</PluginType>
   <Package>
     <PackageType>System</PackageType>
-    <Location>https://github.com/opensagetv-vibe/opensagetv-vibe-WebClient-Plugin/releases/download/v3.4.1/sagetv-webplayer-3.4.1.zip</Location>
-    <MD5>437783f464e8e4d83b9067e766fb096a</MD5>
+    <Location>https://github.com/opensagetv-vibe/opensagetv-vibe-WebClient-Plugin/releases/download/v3.4.2/sagetv-webplayer-3.4.2.zip</Location>
+    <MD5>d87280c16563c94db2c0e7ea0f1e1463</MD5>
     <Overwrite>true</Overwrite>
   </Package>
   <ImplementationClass></ImplementationClass>
@@ -3822,11 +3826,15 @@ Provides Sports Event monitoring for use by the SRE plugin
   <Author>OpenSageTV Vibe</Author>
   <CreationDate>2026.09.22</CreationDate>
   <ModificationDate>2026.12.14</ModificationDate>
-  <Version beta="true">3.4.1</Version>
+  <Version beta="true">3.4.2</Version>
   <OS>Windows</OS>
   <Desktop>false</Desktop>
   <ResourcePath>sagetvwebplayer</ResourcePath>
   <ReleaseNotes><![CDATA[
+3.4.2
+- Fix MiniClient OPENURL paths containing raw spaces, including live TV and recordings with spaced filenames.
+- Preserve encoded paths, literal plus signs, Windows separators and existing MediaFile authorization.
+
 3.4.1
 - Connect locally through loopback when the public SageTV API confirms a server process, avoiding Docker hostname lookup failures.
 - Preserve explicit remote server addresses and ports; report startup destination, stage and exception type on failure.
@@ -4178,8 +4186,8 @@ Provides Sports Event monitoring for use by the SRE plugin
   <PluginType>Standard</PluginType>
   <Package>
     <PackageType>System</PackageType>
-    <Location>https://github.com/opensagetv-vibe/opensagetv-vibe-WebClient-Plugin/releases/download/v3.4.1/sagetv-webplayer-3.4.1.zip</Location>
-    <MD5>437783f464e8e4d83b9067e766fb096a</MD5>
+    <Location>https://github.com/opensagetv-vibe/opensagetv-vibe-WebClient-Plugin/releases/download/v3.4.2/sagetv-webplayer-3.4.2.zip</Location>
+    <MD5>d87280c16563c94db2c0e7ea0f1e1463</MD5>
     <Overwrite>true</Overwrite>
   </Package>
   <ImplementationClass></ImplementationClass>
