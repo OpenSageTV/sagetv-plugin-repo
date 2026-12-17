@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<PluginRepository version="2026.1216.1903">
+<PluginRepository version="2026.1216.1923">
 <SageTVPlugin>
 
   <Name>Signal Strength on OSD</Name>
@@ -3119,10 +3119,10 @@ Provides Sports Event monitoring for use by the SRE plugin
     ]]></Description>
        <Author>skiingwiz</Author>
        <CreationDate>2016.04.23</CreationDate>
-       <ModificationDate>2023.03.22</ModificationDate>
-       <Version>2.1.0</Version>
+       <ModificationDate>2026.12.16</ModificationDate>
+       <Version>2.1.1</Version>
        <ResourcePath>plugins/livepvrdata-server</ResourcePath>
-       <Webpage>https://github.com/livepvrdata-oss/livepvrdata-svc</Webpage>
+       <Webpage>https://github.com/OpenSageTV/livepvrdata-svc</Webpage>
        <Dependency>
                <JVM/>
                <MinVersion>1.8</MinVersion>
@@ -3142,11 +3142,13 @@ Provides Sports Event monitoring for use by the SRE plugin
        <PluginType>Standard</PluginType>
        <Package>
                <PackageType>System</PackageType>
-               <Location>http://github.com/livepvrdata-oss/livepvrdata-svc/releases/download/2.1.0/livepvrdata-svc-war-2.1.0.zip</Location>
-               <MD5>2a51033e4e76f84c9459924fc562c512</MD5>
+               <Location>https://github.com/OpenSageTV/livepvrdata-svc/releases/download/2.1.1/livepvrdata-svc-war-2.1.1.zip</Location>
+               <MD5>6f8095010a6da4ef64f0b237eb9ff747</MD5>
                <Overwrite>true</Overwrite>
        </Package>
            <ReleaseNotes><![CDATA[
+2.1.1
+* Send an explicit User-Agent on feed requests; ESPN now rejects Java's default User-Agent (HTTP 403), which broke all monitors
 2.1.0
 * Move to different MLB monitor
 * Update team maps
