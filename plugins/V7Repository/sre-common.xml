@@ -120,7 +120,7 @@
 
 		<PackageType>JAR</PackageType>
 
-		<Location>http://bitbucket.org/skiingwiz/sagetv-sre/downloads/sre-common-3.0.0.1595.zip</Location>
+		<Location>https://github.com/OpenSageTV/sagetv-plugin-repo/releases/download/1/sre-common-3.0.0.1595.zip</Location>
 
 		<MD5>2bc0d6631f4a331e4aecb0b3e25aead3</MD5>
 
