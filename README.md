@@ -1,7 +1,7 @@
 # SageTV Plugin Repository for V9
 
 
-[![Build Status](https://travis-ci.com/OpenSageTV/sagetv-plugin-repo.svg?branch=master)](https://travis-ci.com/OpenSageTV/sagetv-plugin-repo)
+[![Build plugin catalog](https://github.com/OpenSageTV/sagetv-plugin-repo/actions/workflows/build-catalog.yml/badge.svg)](https://github.com/OpenSageTV/sagetv-plugin-repo/actions/workflows/build-catalog.yml)
 
 This is a plugin repository (ie, XML manifest repository) for SageTV V9 Open Source Plugins.
 
@@ -13,7 +13,7 @@ You can add more than one xml in your folder, but, the start and end of each xml
 
 ie, the plugin xml is exactly the same as your Plugin's Manifest.
 
-When you commit your changes, create a `PULL REQUEST` and your plugin manifest will be included (at some timed interval, usually once a day, or sooner)
+When you commit your changes, create a `PULL REQUEST`.  A check on the pull request validates your manifest, and once the pull request is merged the catalog is rebuilt and published automatically by a GitHub Actions workflow (usually within a minute or two).
 
 Do not edit the `SageTVPluginsV9.xml` file.  This file is automatically re-generated based on the content in the `plugins` directory.
 

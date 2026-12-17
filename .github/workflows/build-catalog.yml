@@ -1,0 +1,54 @@
+# Rebuilds SageTVPluginsV9*.xml/.md5 from the manifests in plugins/ and beta-plugins/
+# whenever a change lands on master (i.e. after a PR is merged), and commits the result.
+# Pushes made with GITHUB_TOKEN do not trigger workflows, so this cannot loop.
+name: Build plugin catalog
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'plugins/**'
+      - 'beta-plugins/**'
+      - 'buildxml.sh'
+      - 'buildpluginsxml.sh'
+      - '.github/workflows/build-catalog.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-catalog
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install xmllint
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libxml2-utils
+
+      - name: Build catalogs
+        run: ./buildpluginsxml.sh 2>&1 | tee build.log
+
+      - name: Fail if any plugin manifest was rejected
+        run: |
+          if grep -q 'PLUGIN FAILURES' build.log; then
+            echo "::error::One or more plugin manifests failed validation; catalog not published. See the build log above."
+            exit 1
+          fi
+
+      - name: Commit and push if changed
+        run: |
+          git add SageTVPluginsV9.xml SageTVPluginsV9.md5 SageTVPluginsV9Beta.xml SageTVPluginsV9Beta.md5
+          if git diff --cached --quiet; then
+            echo "Catalog unchanged"
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ver=$(grep -o 'PluginRepository version="[^"]*"' SageTVPluginsV9.xml | cut -d'"' -f2)
+          git commit -m "Refresh official catalog ($ver) [skip ci]"
+          git push
