@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<PluginRepository version="2026.1216.1841">
+<PluginRepository version="2026.1216.1903">
 <SageTVPlugin>
 
   <Name>Signal Strength on OSD</Name>
@@ -15603,7 +15603,7 @@ As an aside, it is worth noting that this plugin is implemented completely in Gr
 
 		<PackageType>JAR</PackageType>
 
-		<Location>http://bitbucket.org/skiingwiz/sagetv-sre/downloads/sre-common-3.0.0.1595.zip</Location>
+		<Location>https://github.com/OpenSageTV/sagetv-plugin-repo/releases/download/1/sre-common-3.0.0.1595.zip</Location>
 
 		<MD5>2bc0d6631f4a331e4aecb0b3e25aead3</MD5>
 
