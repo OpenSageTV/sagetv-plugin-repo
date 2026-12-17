@@ -19,7 +19,7 @@ echo "<?xml version=\"1.0\" encoding=\"UTF-8\"?>" > ${TMP_FILE}
 echo "<PluginRepository version=\"${VERSION}\">" >> ${TMP_FILE}
 
 # finding regular xml manifests
-for file in `find ${PLUGIN_DIR}/ -name '*.xml'` ; do
+for file in `find ${PLUGIN_DIR}/ -name '*.xml' | LC_ALL=C sort` ; do
     # validate the xml we just got
     xmllint --noout ${file}
     if [ $? -eq 0 ] ; then
@@ -35,7 +35,7 @@ done
 # resolve .url locators
 mkdir tmp
 cd tmp
-for file in `find ../${PLUGIN_DIR}/ -name '*.url'` ; do
+for file in `find ../${PLUGIN_DIR}/ -name '*.url' | LC_ALL=C sort` ; do
     if [ -e tmp.xml ] ; then
        rm tmp.xml
     fi
