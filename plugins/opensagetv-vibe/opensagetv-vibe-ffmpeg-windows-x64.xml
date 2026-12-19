@@ -4,17 +4,17 @@
   <Identifier>SageTVFFmpegPluginWinx64</Identifier>
   <Author>OpenSageTV Vibe</Author>
   <CreationDate>2026.09.20</CreationDate>
-  <ModificationDate>2026.12.06</ModificationDate>
-  <Version beta="true">0.1.42</Version>
+  <ModificationDate>2026.12.19</ModificationDate>
+  <Version beta="true">0.1.43</Version>
   <OS>Windows</OS>
   <Desktop>false</Desktop>
   <ServerOnly>true</ServerOnly>
   <Description>Windows x64 server plugin that utilizes the OpenSageTV Vibe FFmpeg runtime. Stock Sage.jar and stock ffmpeg remain untouched.</Description>
   <PluginType>Standard</PluginType>
   <ImplementationClass>org.opensagetv.vibe.ffmpeg.SageTVFFmpegPlugin</ImplementationClass>
-  <Package><PackageType>JAR</PackageType><Location>https://github.com/opensagetv-vibe/opensagetv-vibe-FFmpeg-Plugin/releases/download/v0.1.42/SageTVFFmpegPlugin-jar-0.1.42.zip</Location><MD5>6e758b08d7319e4fa7aba00b78b24136</MD5></Package>
-  <Package><PackageType>System</PackageType><Location>https://github.com/opensagetv-vibe/opensagetv-vibe-FFmpeg-Plugin/releases/download/v0.1.42/SageTVFFmpegPlugin-system-windows-x64-0.1.42.zip</Location><MD5>5e3b6b810b37695a7779a07baa9a8fa3</MD5></Package>
-  <Package><PackageType>System</PackageType><Location>https://github.com/opensagetv-vibe/opensagetv-vibe-ffmpeg-mim/releases/download/v0.4.40/OpenSageTVVibeMIMRuntimeWindowsx64-0.4.40.zip</Location><MD5>4bf01578803c8c2dc9e4ebd86670fc22</MD5></Package>
+  <Package><PackageType>JAR</PackageType><Location>https://github.com/opensagetv-vibe/opensagetv-vibe-FFmpeg-Plugin/releases/download/v0.1.43/SageTVFFmpegPlugin-jar-0.1.43.zip</Location><MD5>6ecd7dee5ea095064f2916991791fe0a</MD5></Package>
+  <Package><PackageType>System</PackageType><Location>https://github.com/opensagetv-vibe/opensagetv-vibe-FFmpeg-Plugin/releases/download/v0.1.43/SageTVFFmpegPlugin-system-windows-x64-0.1.43.zip</Location><MD5>cf2537394ee70b528a807327fc3935b2</MD5></Package>
+  <Package><PackageType>System</PackageType><Location>https://github.com/opensagetv-vibe/opensagetv-vibe-ffmpeg-mim/releases/download/v0.4.51/OpenSageTVVibeMIMRuntimeWindowsx64-0.4.51.zip</Location><MD5>1d983680c4249dcad4d2845bf6a9bd1c</MD5></Package>
   <Dependency><core/><MinVersion>9.2.2</MinVersion></Dependency>
   <Webpage>https://github.com/opensagetv-vibe/opensagetv-vibe-FFmpeg-Plugin</Webpage>
   <ReleaseNotes>See project CHANGELOG.md.</ReleaseNotes>
