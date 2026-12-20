@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<PluginRepository version="2026.1220.0046">
+<PluginRepository version="2026.1220.0056">
 <SageTVPlugin>
 
   <Name>Signal Strength on OSD</Name>
@@ -17595,6 +17595,27 @@ Provides Sports Event monitoring for use by the SRE plugin
     <Overwrite>true</Overwrite>
   </Package>
   <ImplementationClass></ImplementationClass>
+</SageTVPlugin>
+<SageTVPlugin>
+  <Name>OpenSageTV Vibe XMLTV</Name>
+  <Identifier>OpenSageTVVibeXMLTVPlugin</Identifier>
+  <Author>OpenSageTV Vibe</Author>
+  <CreationDate>2026.10.18</CreationDate>
+  <ModificationDate>2026.12.19</ModificationDate>
+  <Version beta="true">3.6.0</Version>
+  <OS>Linux</OS><OS>Win</OS><OS>Mac</OS>
+  <Desktop>false</Desktop><ServerOnly>true</ServerOnly>
+  <Description>Stock-server XMLTV EPG importer with guarded registration, STV configuration, legacy profiles, stable Show IDs and optional TMDB enrichment.</Description>
+  <PluginType>Standard</PluginType>
+  <ImplementationClass>xmltv.XMLTVStandardPlugin</ImplementationClass>
+  <Package>
+    <PackageType>JAR</PackageType>
+    <Location>https://github.com/opensagetv-vibe/opensagetv-vibe-Xmltv-Plugin/releases/download/v3.6.0/OpenSageTVVibeXMLTVPlugin-jar-3.6.0.zip</Location>
+    <MD5>885020bcc77f2160925fd7844bab94f5</MD5>
+  </Package>
+  <Dependency><core/><MinVersion>9.2.2</MinVersion></Dependency>
+  <Webpage>https://github.com/opensagetv-vibe/opensagetv-vibe-Xmltv-Plugin</Webpage>
+  <ReleaseNotes>Beta: native Windows and physical stock/SageMC STV Configure checks remain unverified. See the v3.6.0 release notes and migration guidance.</ReleaseNotes>
 </SageTVPlugin>
 <SageTVPlugin>
   <Name>Phoenix3</Name>
