@@ -1,0 +1,51 @@
+<SageTVPlugin>
+       <Name>Pro Sports Events</Name>
+       <Identifier>proevents</Identifier>
+       <Description><![CDATA[
+A friendlier view of the Live PVR Data events page for the four major pro leagues.
+Shows today's (or any day's) NHL, NBA, NFL and MLB games in columns with league and team logos,
+start times, and live game clocks. Spoiler-free: no scores are shown.
+
+Open it from the SageTV Web Applications page (/apps) or at /sage/proevents/pro_events.groovy.
+A second page, Other Sports, covers everything else Live PVR Data watches (college sports, WNBA,
+Formula 1, NASCAR) with team logos, a search box and a Live-only filter.
+Times are shown in US Eastern time by default; set the server property proevents/timezone
+(for example America/Los_Angeles) to use another zone.
+Team and league logos are loaded from ESPN, so the browser needs internet access.
+       ]]></Description>
+       <Author>wayner9</Author>
+       <CreationDate>2026.12.21</CreationDate>
+       <ModificationDate>2026.12.21</ModificationDate>
+       <Version>1.1.0</Version>
+       <ResourcePath>webserver/groovy/proevents</ResourcePath>
+       <Webpage>https://github.com/wayner9/sagetv-proevents</Webpage>
+       <Dependency>
+               <Core/>
+               <MinVersion>9.0</MinVersion>
+       </Dependency>
+       <Dependency>
+               <Plugin>Web</Plugin>
+               <MinVersion>4.0.0</MinVersion>
+       </Dependency>
+       <Dependency>
+               <Plugin>jetty</Plugin>
+               <MinVersion>3.0.1</MinVersion>
+       </Dependency>
+       <Dependency>
+               <Plugin>livepvrdataserver</Plugin>
+               <MinVersion>2.1.1</MinVersion>
+       </Dependency>
+       <PluginType>Standard</PluginType>
+       <Package>
+               <PackageType>System</PackageType>
+               <Location>https://github.com/wayner9/sagetv-proevents/releases/download/1.1.0/proevents-1.1.0.zip</Location>
+               <MD5>63135e451c872eae4cbe43db58d5771a</MD5>
+               <Overwrite>true</Overwrite>
+       </Package>
+       <ReleaseNotes><![CDATA[
+1.1.0 - Add the Other Sports page (college sports, WNBA, motorsport) and its /apps link;
+links between the two pages.
+1.0.0 - Initial release: NHL, NBA, NFL and MLB columns with league and team logos, day picker,
+live clocks, auto-refresh while games are live, and a link on the Jetty /apps page.
+       ]]></ReleaseNotes>
+</SageTVPlugin>
