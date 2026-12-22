@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<PluginRepository version="2026.1221.2154">
+<PluginRepository version="2026.1222.1308">
 <SageTVPlugin>
 
   <Name>Signal Strength on OSD</Name>
@@ -17215,7 +17215,7 @@ Provides Sports Event monitoring for use by the SRE plugin
 </SageTVPlugin>
 <SageTVPlugin>
   <Name>OpenSageTV Vibe Web Client</Name>
-  <Identifier>sagetvwebplayer</Identifier>
+  <Identifier>sagetvwebplayerwindows</Identifier>
   <Description>Browser MiniClient and media player for stock SageTV servers. Uses the required OpenSageTV Vibe FFmpeg Plugin for transcoding while preserving the stock Sage.jar and stock ffmpeg.</Description>
   <Author>OpenSageTV Vibe</Author>
   <CreationDate>2026.09.22</CreationDate>
