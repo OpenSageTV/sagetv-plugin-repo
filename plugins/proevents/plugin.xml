@@ -15,8 +15,8 @@ Team and league logos are loaded from ESPN, so the browser needs internet access
        ]]></Description>
        <Author>wayner9</Author>
        <CreationDate>2026.12.21</CreationDate>
-       <ModificationDate>2026.12.21</ModificationDate>
-       <Version>1.1.0</Version>
+       <ModificationDate>2026.12.22</ModificationDate>
+       <Version>1.1.1</Version>
        <ResourcePath>webserver/groovy/proevents</ResourcePath>
        <Webpage>https://github.com/wayner9/sagetv-proevents</Webpage>
        <Dependency>
@@ -38,11 +38,12 @@ Team and league logos are loaded from ESPN, so the browser needs internet access
        <PluginType>Standard</PluginType>
        <Package>
                <PackageType>System</PackageType>
-               <Location>https://github.com/wayner9/sagetv-proevents/releases/download/1.1.0/proevents-1.1.0.zip</Location>
-               <MD5>63135e451c872eae4cbe43db58d5771a</MD5>
+               <Location>https://github.com/wayner9/sagetv-proevents/releases/download/1.1.1/proevents-1.1.1.zip</Location>
+               <MD5>3c99958dd12b7f24a024c4f18f6205ec</MD5>
                <Overwrite>true</Overwrite>
        </Package>
        <ReleaseNotes><![CDATA[
+1.1.1 - The Other Sports entry on the /apps page now shows its own name instead of "Pro Sports Events".
 1.1.0 - Add the Other Sports page (college sports, WNBA, motorsport) and its /apps link;
 links between the two pages.
 1.0.0 - Initial release: NHL, NBA, NFL and MLB columns with league and team logos, day picker,
