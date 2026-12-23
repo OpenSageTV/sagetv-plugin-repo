@@ -6,11 +6,16 @@
   <Author>OpenSageTV Vibe</Author>
   <CreationDate>2026.09.22</CreationDate>
   <ModificationDate>2026.12.23</ModificationDate>
-  <Version beta="true">3.4.6</Version>
+  <Version beta="true">3.4.7</Version>
   <OS>Windows</OS>
   <Desktop>false</Desktop>
   <ResourcePath>sagetvwebplayer</ResourcePath>
   <ReleaseNotes><![CDATA[
+3.4.7
+- Let plain Escape reach Vibe when VS Code's embedded browser has already prevented the default action but still propagates the key from the focused app.
+- Keep host-prevented non-Escape and modified shortcuts host-owned; local dialogs and controls retain first refusal.
+- Chromium and WebKit simulated-preload tests pass. The reporter's physical VS Code Guide retest remains pending.
+
 3.4.6
 - Route the physical Escape key to SageTV Options so it opens Guide options; Shift+Escape restores the hidden browser toolbar.
 - Keep Backspace and gamepad B mapped to Back and preserve explicit user key mappings.
@@ -387,8 +392,8 @@
   <PluginType>Standard</PluginType>
   <Package>
     <PackageType>System</PackageType>
-    <Location>https://github.com/opensagetv-vibe/opensagetv-vibe-WebClient-Plugin/releases/download/v3.4.6/sagetv-webplayer-3.4.6.zip</Location>
-    <MD5>444cc695e084ffdeb8683fda4d57dbcc</MD5>
+    <Location>https://github.com/opensagetv-vibe/opensagetv-vibe-WebClient-Plugin/releases/download/v3.4.7/sagetv-webplayer-3.4.7.zip</Location>
+    <MD5>fb1c9b467c3b880cd6ed1b7d339584ba</MD5>
     <Overwrite>true</Overwrite>
   </Package>
   <ImplementationClass></ImplementationClass>
