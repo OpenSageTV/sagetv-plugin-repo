@@ -4,16 +4,16 @@
   <Identifier>SageTVFFmpegPluginWinx64</Identifier>
   <Author>OpenSageTV Vibe</Author>
   <CreationDate>2026.09.20</CreationDate>
-  <ModificationDate>2026.12.24</ModificationDate>
-  <Version beta="true">0.1.44</Version>
+  <ModificationDate>2026.12.25</ModificationDate>
+  <Version beta="true">0.1.45</Version>
   <OS>Windows</OS>
   <Desktop>false</Desktop>
   <ServerOnly>true</ServerOnly>
   <Description>Windows x64 server plugin that utilizes the OpenSageTV Vibe FFmpeg runtime. Stock Sage.jar and stock ffmpeg remain untouched.</Description>
   <PluginType>Standard</PluginType>
   <ImplementationClass>org.opensagetv.vibe.ffmpeg.SageTVFFmpegPlugin</ImplementationClass>
-  <Package><PackageType>JAR</PackageType><Location>https://github.com/opensagetv-vibe/opensagetv-vibe-FFmpeg-Plugin/releases/download/v0.1.44/SageTVFFmpegPlugin-jar-0.1.44.zip</Location><MD5>8e1b83d9f781b9ba466ff7c13febb949</MD5></Package>
-  <Package><PackageType>System</PackageType><Location>https://github.com/opensagetv-vibe/opensagetv-vibe-FFmpeg-Plugin/releases/download/v0.1.44/SageTVFFmpegPlugin-system-windows-x64-0.1.44.zip</Location><MD5>41f2c074b0edfc85d457250c6ac3c17d</MD5></Package>
+  <Package><PackageType>JAR</PackageType><Location>https://github.com/opensagetv-vibe/opensagetv-vibe-FFmpeg-Plugin/releases/download/v0.1.45/SageTVFFmpegPlugin-jar-0.1.45.zip</Location><MD5>f6f3de5a2a5dd7b434ed5ecbdd95b9f6</MD5></Package>
+  <Package><PackageType>System</PackageType><Location>https://github.com/opensagetv-vibe/opensagetv-vibe-FFmpeg-Plugin/releases/download/v0.1.45/SageTVFFmpegPlugin-system-windows-x64-0.1.45.zip</Location><MD5>1bd745bff8ba0fcbd849944e3a9581ef</MD5></Package>
   <Package><PackageType>System</PackageType><Location>https://github.com/opensagetv-vibe/opensagetv-vibe-ffmpeg-mim/releases/download/v0.4.51/OpenSageTVVibeMIMRuntimeWindowsx64-0.4.51.zip</Location><MD5>1d983680c4249dcad4d2845bf6a9bd1c</MD5></Package>
   <Dependency><core/><MinVersion>9.2.2</MinVersion></Dependency>
   <Webpage>https://github.com/opensagetv-vibe/opensagetv-vibe-FFmpeg-Plugin</Webpage>
