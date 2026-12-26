@@ -4,15 +4,15 @@
   <Identifier>SageTVFFmpegPluginSTVILinux</Identifier>
   <Author>OpenSageTV Vibe</Author>
   <CreationDate>2026.09.20</CreationDate>
-  <ModificationDate>2026.12.24</ModificationDate>
-  <Version beta="true">0.1.44</Version>
+  <ModificationDate>2026.12.25</ModificationDate>
+  <Version beta="true">0.1.45</Version>
   <OS>Linux</OS>
   <Desktop>false</Desktop>
   <Description>STVi configuration and monitoring UI for OpenSageTV Vibe FFmpeg Plugin.</Description>
   <PluginType>STVI</PluginType>
   <STVImport>SageTVFFmpegPlugin.stvi</STVImport>
-  <Package><PackageType>STVI</PackageType><Location>https://github.com/opensagetv-vibe/opensagetv-vibe-FFmpeg-Plugin/releases/download/v0.1.44/SageTVFFmpegPlugin-STVI-0.1.44.zip</Location><MD5>aa0e037fa90495b757f3645c9b590565</MD5></Package>
-  <Dependency><Plugin>SageTVFFmpegPluginLinux</Plugin><MinVersion>0.1.44</MinVersion></Dependency>
+  <Package><PackageType>STVI</PackageType><Location>https://github.com/opensagetv-vibe/opensagetv-vibe-FFmpeg-Plugin/releases/download/v0.1.45/SageTVFFmpegPlugin-STVI-0.1.45.zip</Location><MD5>f1bb54afc34cab2bd8cb092a5714e15d</MD5></Package>
+  <Dependency><Plugin>SageTVFFmpegPluginLinux</Plugin><MinVersion>0.1.45</MinVersion></Dependency>
   <Dependency><STV>SageTV7</STV><MinVersion>7.0</MinVersion></Dependency>
   <Webpage>https://github.com/opensagetv-vibe/opensagetv-vibe-FFmpeg-Plugin</Webpage>
 </SageTVPlugin>
